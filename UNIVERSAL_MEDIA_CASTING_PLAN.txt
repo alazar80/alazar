@@ -1,0 +1,21 @@
+UNIVERSAL MEDIA CASTING PLAN
+Repository: alazar80/alazar
+Branch: main
+Status: planning only; implementation and device testing pending.
+
+README context:
+GitHub profile README and banner assets; no casting application identified.
+
+Scope:
+No casting implementation. Document profile-level capability links only after verified projects exist; do not imply compatibility. Inspect README rendering and avoid changing unrelated profile content.
+
+Requirements:
+- Inspect actual implementation and receiver support before coding.
+- Explicit user action; authorized public content only.
+- Preserve existing architecture and privacy; no new branches or GitHub Actions.
+- Handle disconnects and avoid exposing credentials or private data.
+
+Two-minute start:
+Locate profile sections for future verified project links.
+
+Reference: https://developers.google.com/cast/docs/overview
